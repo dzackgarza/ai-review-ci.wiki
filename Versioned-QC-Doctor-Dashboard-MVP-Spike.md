@@ -2,7 +2,7 @@
 
 This page records the ai-review-ci side of the dashboard MVP. The implementation spike is [ai-review-ci PR #113](https://github.com/dzackgarza/ai-review-ci/pull/113), paired with [github-dashboard PR #13](https://github.com/dzackgarza/github-dashboard/pull/13).
 
-The dashboard-level ambient plan is [GitHub/QC/local-state MVP](https://github.com/dzackgarza/github-dashboard/wiki/GitHub-QC-Local-State-MVP).
+The dashboard-level ambient plan is [[GitHub Dashboard Control-Plane MVP|GitHub-Dashboard-Control-Plane-MVP]].
 
 ## Goal
 
