@@ -9,6 +9,7 @@
 
 - [[Global QC Signal Chain and Gating Redesign|Global-QC-Signal-Chain-and-Gating-Redesign]]
 - [[Bridge-Burning QC Detectors|Bridge-Burning-QC-Detectors]]
+- [[Versioned QC Doctor Dashboard MVP Spike|Versioned-QC-Doctor-Dashboard-MVP-Spike]]
 
 ## Policy Metadata And Review Output
 
