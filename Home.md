@@ -4,6 +4,7 @@
 
 - [[Global QC and Review Doctrine|Global-QC-and-Review-Doctrine]]
 - [[QC Design Map|QC-Design-Map]]
+- [[Policy Alignment Gate|Policy-Alignment-Gate]]
 
 ## Signal Chain And Gates
 
