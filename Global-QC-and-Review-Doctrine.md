@@ -32,16 +32,16 @@ Rules:
 
 ## Mandatory But Precise
 
-Strict QC is mandatory.
-False positives and overbroad rules are central defects, not reasons for downstream bypasses.
+Strict QC is mandatory, and a rule that fires on correct code is a defect in the rule.
 
-Rules:
+This page does not own that stance. [CONTRIBUTING.md](https://github.com/dzackgarza/ai-review-ci/blob/main/CONTRIBUTING.md) does, along with the authority test a
+proposal has to pass, the asymmetry between strictifying a rule and relaxing one, and the
+worked specimens of proposals that inverted it while citing the policies that forbid it.
 
-- Fix rule precision upstream rather than adding generic downstream suppressions.
-- Do not weaken runtime-default, fallback, type-escape, mock, skip, or source-policing policies to reduce noise.
-- If a correct fail-loud implementation is blocked by contradictory or overbroad rules, repair the rule contract in `ai-review-ci`.
-- Never create pressure toward `--no-verify` as the normal path.
-  If hooks are too heavy or too noisy, fix the tiering or precision.
+The design consequence for this page: repair rule precision here, for every repository at
+once. Do not weaken runtime-default, fallback, type-escape, mock, skip, or source-policing
+policies to reduce noise, and never create pressure toward `--no-verify` as the normal
+path — if hooks are too heavy or too noisy, fix the tiering or the precision.
 
 ## Signal Tiers
 

@@ -2,7 +2,8 @@
 
 ## Doctrine
 
-- [[Global QC and Review Doctrine|Global-QC-and-Review-Doctrine]]
+- [CONTRIBUTING.md](https://github.com/dzackgarza/ai-review-ci/blob/main/CONTRIBUTING.md) — what this repository holds, and whether a proposal belongs here. Read first.
+- [[Global QC and Review Doctrine|Global-QC-and-Review-Doctrine]] — system design
 - [[QC Design Map|QC-Design-Map]]
 - [[Policy Alignment Gate|Policy-Alignment-Gate]]
 
