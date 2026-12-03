@@ -17,7 +17,6 @@ Included:
 - Doctor CLI for target repository inspection.
 - Effective profile, delegation, workflow, branch-protection, and proof-configuration observations.
 - Installer and scaffold integration.
-- PR `qc-doctor` gate.
 - Target-repo fixture proof.
 - Consumer documentation.
 
@@ -65,6 +64,6 @@ The dashboard must not infer QC health from file presence, workflow filenames, j
 The spike is complete only when:
 
 - `ai-review-ci doctor --json` emits the stable contract for target repositories.
-- CI publishes a deterministic `qc-doctor` payload for PR consumers.
+- CI publishes a deterministic `qc-doctor` payload.
 - Fixture target repositories cover compliant, stale, misconfigured, uninstalled, unverifiable, wrong-profile, wrong-root, and missing-boundary-proof paths.
 - Consumer docs explain how dashboards and downstream repos consume the contract without copying QC policy.

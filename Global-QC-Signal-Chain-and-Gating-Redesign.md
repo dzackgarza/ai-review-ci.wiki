@@ -16,12 +16,10 @@ The remedy is signal **precision** — make the real policies fire exactly, add 
 
 ## Design
 
-### Two layers, neither using a fabricated score
+### Deterministic mechanical QC, with no fabricated score
 
-1. **Deterministic mechanical QC** — semgrep/ast-grep/tsc/eslint/biome/jscpd/lizard/dead-code/slop-scan.
-   Hard, binary, **required in CI on the PR unified diff**, and un-disableable from a local justfile.
-2. **LLM review** — signal-only; always green unless the review process errors.
-   The gate is **evidence-backed thread resolution** (zero unresolved reviewer threads; each resolution cites a commit or a disposition-ledger entry per `AGENTS.md`). The `_review.yml` health-score threshold is deleted.
+Semgrep/ast-grep/tsc/eslint/biome/jscpd/lizard/dead-code/slop-scan.
+Hard, binary, **required in CI on the pushed diff**, and un-disableable from a local justfile.
 
 ### Gate placement
 
@@ -43,5 +41,5 @@ The remedy is signal **precision** — make the real policies fire exactly, add 
 
 ## Execution order
 
-Signal fixes → new gates → topology → enforcement.
+Signal fixes → topology.
 See the linked sub-issues for per-task evidence and acceptance criteria.
