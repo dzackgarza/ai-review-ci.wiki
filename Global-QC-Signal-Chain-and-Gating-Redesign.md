@@ -29,9 +29,9 @@ The remedy is signal **precision** — make the real policies fire exactly, add 
 | --- | --- | --- |
 | pre-commit (local) | fast deterministic checks on changed files | local only (CI is authoritative) |
 | pre-push (local) | fuller deterministic stack | local only |
-| PR / CI (diff scope) | deterministic stack + delegation-drift + app-boot + LLM threads | **required, un-bypassable** |
+| CI on push (diff scope) | deterministic stack | **required, un-bypassable** |
 | ambient CI (repo scope / cron) | whole-repo backlog & trends | **non-gating but non-suppressible** (tracked/surfaced, never silently ignorable) |
-| PR gates evaluate the **unified diff only**; the pre-existing repo-wide backlog never blocks an unrelated PR. "Non-gating" is *not* "advisory/ignorable" — anything that can be silently ignored gets suppressed (exactly what happened to the slop report's mock policy). |  |  |
+| "Non-gating" is *not* "advisory/ignorable" — anything that can be silently ignored gets suppressed (exactly what happened to the slop report's mock policy). |  |  |
 
 ### Signal fixes (make real policies fire precisely — do NOT delete policy)
 
@@ -40,18 +40,6 @@ The remedy is signal **precision** — make the real policies fire exactly, add 
 - Dedupe `no-nullish-coalescing` vs `ts-no-nullish-default` (identical `??` match).
   The no-fallback policy stays.
 - Extend TS mock vocabulary: `vi.stubGlobal`/`vi.fn`/`vi.spyOn`/`vi.stubEnv` (+ jest), alongside `ts-no-vi-mock`.
-
-### New gates
-
-- **Delegation-drift conformance**: fail when a consumer `test`/`test-ci` does not route through the global justfiles.
-  Runs in CI.
-- **App-boot/render**: build + serve real client against real server; assert it renders without the ErrorBoundary.
-  Real-boundary proof, not a mocked smoke test.
-
-### Enforcement
-
-- Automate branch protection (`gh api .../branches/{b}/protection`) in the install path; mark the deterministic-QC, app-boot, drift, and thread-resolution checks as required.
-  Apply to consumer repos.
 
 ## Execution order
 

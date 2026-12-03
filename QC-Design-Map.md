@@ -8,7 +8,7 @@ This page is the structured entry point for durable `dzackgarza/ai-review-ci` de
 
 ## Signal Chain And Gates
 
-- [[Global QC Signal Chain and Gating Redesign|Global-QC-Signal-Chain-and-Gating-Redesign]] records the deterministic-vs-review split, gate placement, branch protection expectations, and signal-chain fixes.
+- [[Global QC Signal Chain and Gating Redesign|Global-QC-Signal-Chain-and-Gating-Redesign]] records the deterministic-vs-ambient split and signal-chain fixes.
 - [[Bridge-Burning QC Detectors|Bridge-Burning-QC-Detectors]] records the detector implementation plan for defaults, fallbacks, mocks, skips, language-specific rules, and structural AST checks.
 
 ## Policy Metadata And Review Output

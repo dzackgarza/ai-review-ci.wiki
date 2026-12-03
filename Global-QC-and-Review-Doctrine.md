@@ -50,11 +50,10 @@ Put each proof at the tier where it gives useful signal without forcing bypasses
 Rules:
 
 - Commit tier: fast correctness and normalization checks.
-- Push/PR tier: full slop, style, coverage, dependency, and project-boundary checks.
-- PR deterministic gates: diff determinism, delegation conformance, review-thread resolution, branch protection, and app boot where the profile requires it.
+- Push tier: full slop, style, coverage, dependency, and project-boundary checks.
 - Scheduled or ambient audits: broad debt scans that should not block unrelated clean diffs.
 - Deferred debt must be tracked explicitly.
-  Moving a broad scan out of a PR gate is not permission to forget it.
+  Moving a broad scan out of the push tier is not permission to forget it.
 
 ## User-Observable App Proof
 
